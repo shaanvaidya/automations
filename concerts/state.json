@@ -1,27 +1,7 @@
 {
-  "last_updated": "2026-11-23T20:24:44.844625-08:00",
+  "last_updated": "2026-12-01T00:57:11.793883-08:00",
   "schema_version": 1,
   "shows": {
-    "august-hall:2026-11-25:dj-raphi-hype-tour-usa-2-0": {
-      "date": "2026-11-25",
-      "first_seen": "2026-07-27",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "DJ Raphi HYPE TOUR USA 2.0",
-      "url": "https://www.livenation.com/event/G5vYZ_CHogt-I/dj-raphi-hype-tour-usa-2-0",
-      "venue": "August Hall"
-    },
-    "august-hall:2026-11-28:vessbroz": {
-      "date": "2026-11-28",
-      "first_seen": "2026-09-28",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Vessbroz",
-      "url": "https://www.livenation.com/event/G5vYZ_KLQ1qwG/vessbroz",
-      "venue": "August Hall"
-    },
     "august-hall:2026-12-01:jalen-ngonda-doctrine-of-love-tour": {
       "date": "2026-12-01",
       "first_seen": "2026-07-18",
@@ -35,7 +15,7 @@
       "date": "2026-12-05",
       "first_seen": "2026-10-05",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Earlybirds Club",
       "url": "https://www.livenation.com/event/G5vYZ_KgWoMQ2/earlybirds-club",
@@ -45,7 +25,7 @@
       "date": "2026-12-09",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "title": "The Pineapple Thief",
       "url": "https://www.livenation.com/event/G5vYZ_FljpPHE/the-pineapple-thief",
       "venue": "August Hall"
@@ -479,26 +459,6 @@
       "url": "https://www.livenation.com/event/G5vYZ_2Kc8aP9/the-pre-show-speakeasy-with-hazlett",
       "venue": "August Hall"
     },
-    "bill-graham-civic-auditorium:2026-11-24:steve-lacy": {
-      "date": "2026-11-24",
-      "first_seen": "2026-08-17",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": true,
-      "title": "Steve Lacy",
-      "url": "https://apeconcerts.com/events/steve-lacy-261124/",
-      "venue": "Bill Graham Civic Auditorium"
-    },
-    "bill-graham-civic-auditorium:2026-11-25:steve-lacy": {
-      "date": "2026-11-25",
-      "first_seen": "2026-09-28",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": true,
-      "title": "Steve Lacy",
-      "url": "https://apeconcerts.com/events/steve-lacy-261125/",
-      "venue": "Bill Graham Civic Auditorium"
-    },
     "bill-graham-civic-auditorium:2026-12-02:the-neighbourhood": {
       "date": "2026-12-02",
       "first_seen": "2026-07-18",
@@ -513,7 +473,7 @@
       "date": "2026-12-05",
       "first_seen": "2026-08-17",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "it\u2019s murph",
       "url": "https://apeconcerts.com/events/its-murph-261205/",
@@ -729,25 +689,15 @@
       "url": "https://apeconcerts.com/events/fontaines-dc-270512/",
       "venue": "Bill Graham Civic Auditorium"
     },
-    "bimbo-s-365-club:2026-11-27:firefighters-holiday-ball": {
-      "date": "2026-11-27",
-      "first_seen": "2026-09-21",
+    "bill-graham-civic-auditorium:2027-09-12:dermot-kennedy": {
+      "date": "2027-09-12",
+      "first_seen": "2026-12-01",
       "new_notified": true,
-      "reminder_notified": true,
+      "reminder_notified": false,
       "sold_out": false,
-      "title": "Firefighters Holiday Ball",
-      "url": "https://bimbos365club.com/tm-event/firefighters-holiday-ball/",
-      "venue": "Bimbo's 365 Club"
-    },
-    "bimbo-s-365-club:2026-11-28:fleetwood-macram": {
-      "date": "2026-11-28",
-      "first_seen": "2026-08-17",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Fleetwood Macram\u00e9",
-      "url": "https://bimbos365club.com/tm-event/fleetwood-macrame-4/",
-      "venue": "Bimbo's 365 Club"
+      "title": "Dermot Kennedy",
+      "url": "https://apeconcerts.com/events/dermot-kennedy-261024/",
+      "venue": "Bill Graham Civic Auditorium"
     },
     "bimbo-s-365-club:2026-12-02:the-womack-sisters": {
       "date": "2026-12-02",
@@ -764,7 +714,7 @@
       "first_seen": "2026-11-16",
       "new_notified": true,
       "reminder_notified": true,
-      "sold_out": true,
+      "sold_out": false,
       "title": "The Womack Sisters, DJ Harry Duncan",
       "url": "https://bimbos365club.com/tm-event/the-womack-sisters-2/",
       "venue": "Bimbo's 365 Club"
@@ -784,7 +734,7 @@
       "first_seen": "2026-11-16",
       "new_notified": true,
       "reminder_notified": true,
-      "sold_out": true,
+      "sold_out": false,
       "title": "The Womack Sisters, DJ Harry Duncan",
       "url": "https://bimbos365club.com/tm-event/the-womack-sisters/",
       "venue": "Bimbo's 365 Club"
@@ -793,7 +743,7 @@
       "date": "2026-12-06",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "An Evening with Squirrel Nut Zippers: Christmas Caravan 2026",
       "url": "https://bimbos365club.com/tm-event/an-evening-with-squirrel-nut-zippers-christmas-caravan-2026/",
@@ -803,7 +753,7 @@
       "date": "2026-12-08",
       "first_seen": "2026-10-12",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "An Evening With Sasha Alex Sloan: And The Crowd Goes Mild Tour With Special Guest Macy Todd",
       "url": "https://bimbos365club.com/tm-event/an-evening-with-sasha-alex-sloan-and-the-crowd-goes-mild-tour-with-special-guest-macy-todd/",
@@ -919,6 +869,16 @@
       "url": "https://bimbos365club.com/tm-event/christian-kuria-east-tour/",
       "venue": "Bimbo's 365 Club"
     },
+    "bimbo-s-365-club:2027-03-21:winyah": {
+      "date": "2027-03-21",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Winyah",
+      "url": "https://bimbos365club.com/tm-event/winyah/",
+      "venue": "Bimbo's 365 Club"
+    },
     "bimbo-s-365-club:2027-05-13:the-radio-dept": {
       "date": "2027-05-13",
       "first_seen": "2026-11-16",
@@ -948,76 +908,6 @@
       "title": "Lizzy & the Triggermen, Resistance Swing",
       "url": "https://bimbos365club.com/tm-event/lizzy-the-triggermen-resistance-swing/",
       "venue": "Bimbo's 365 Club"
-    },
-    "bottom-of-the-hill:2026-11-23:pedro-the-lion-karli-fairbanks": {
-      "date": "2026-11-23",
-      "first_seen": "2026-09-28",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Pedro the Lion : Karli Fairbanks",
-      "url": "http://www.bottomofthehill.com/20261123.html",
-      "venue": "Bottom of the Hill"
-    },
-    "bottom-of-the-hill:2026-11-23:pedro-the-lion-tba": {
-      "date": "2026-11-23",
-      "first_seen": "2026-09-14",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Pedro the Lion ~ TBA",
-      "url": "http://www.bottomofthehill.com/20261123.html",
-      "venue": "Bottom of the Hill"
-    },
-    "bottom-of-the-hill:2026-11-27:dr-know-switch-crooks-east-bay-underground": {
-      "date": "2026-11-27",
-      "first_seen": "2026-08-17",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Dr. Know ~ Switch Crooks ~ East Bay Underground",
-      "url": "http://www.bottomofthehill.com/20261127.html",
-      "venue": "Bottom of the Hill"
-    },
-    "bottom-of-the-hill:2026-11-28:the-inciters-a-100s-the-fit-dj-dion-garcia": {
-      "date": "2026-11-28",
-      "first_seen": "2026-08-24",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "The Inciters ~ A-100s ~ The Fit ~ DJ Dion Garcia",
-      "url": "http://www.bottomofthehill.com/20261128.html",
-      "venue": "Bottom of the Hill"
-    },
-    "bottom-of-the-hill:2026-11-28:the-inciters-a-100s-txe-fit-dj-dion-garcia": {
-      "date": "2026-11-28",
-      "first_seen": "2026-08-31",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "The Inciters ~ A-100s ~ Txe Fit ~ DJ Dion Garcia",
-      "url": "http://www.bottomofthehill.com/20261128.html",
-      "venue": "Bottom of the Hill"
-    },
-    "bottom-of-the-hill:2026-11-29:the-clarke-nova-floorists": {
-      "date": "2026-11-29",
-      "first_seen": "2026-10-12",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "The Clarke Nova : Floorists",
-      "url": "http://www.bottomofthehill.com/20261129.html",
-      "venue": "Bottom of the Hill"
-    },
-    "bottom-of-the-hill:2026-11-29:the-clarke-nova-the-floorists-very-paranoia": {
-      "date": "2026-11-29",
-      "first_seen": "2026-09-28",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "The Clarke Nova ~ The Floorists ~ Very Paranoia",
-      "url": "http://www.bottomofthehill.com/20261129.html",
-      "venue": "Bottom of the Hill"
     },
     "bottom-of-the-hill:2026-12-01:fat-evil-children-pluie-spa": {
       "date": "2026-12-01",
@@ -1062,7 +952,7 @@
       "date": "2026-12-04",
       "first_seen": "2026-10-19",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Ultra Q : Cross Stitch",
       "url": "http://www.bottomofthehill.com/20261204.html",
@@ -1072,17 +962,27 @@
       "date": "2026-12-04",
       "first_seen": "2026-10-19",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Ultra Q ~ TBA",
       "url": "http://www.bottomofthehill.com/20261204.html",
+      "venue": "Bottom of the Hill"
+    },
+    "bottom-of-the-hill:2026-12-05:sonny-his-rhinestone-sunsets": {
+      "date": "2026-12-05",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": true,
+      "sold_out": false,
+      "title": "Sonny & His Rhinestone Sunsets",
+      "url": "http://www.bottomofthehill.com/20261205.html",
       "venue": "Bottom of the Hill"
     },
     "bottom-of-the-hill:2026-12-05:sonny-his-rhinestone-sunsets-kelly-mcfarling-noelle-the-deserters": {
       "date": "2026-12-05",
       "first_seen": "2026-08-17",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Sonny & His Rhinestone Sunsets ~ Kelly McFarling ~ Noelle & the Deserters",
       "url": "http://www.bottomofthehill.com/20261205.html",
@@ -1092,7 +992,7 @@
       "date": "2026-12-06",
       "first_seen": "2026-10-26",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Spencer Noble ~ Nina Durango ~ Arcade 9",
       "url": "http://www.bottomofthehill.com/20261206.html",
@@ -1102,7 +1002,7 @@
       "date": "2026-12-08",
       "first_seen": "2026-09-28",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Makeout Reef ~ Lovers Peak",
       "url": "http://www.bottomofthehill.com/20261208.html",
@@ -1112,7 +1012,7 @@
       "date": "2026-12-09",
       "first_seen": "2026-11-16",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Mom Jeans ~ Happy Diving",
       "url": "http://www.bottomofthehill.com/20261209.html",
@@ -1122,7 +1022,7 @@
       "date": "2026-12-10",
       "first_seen": "2026-11-16",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Mom Jeans ~ Happy Diving",
       "url": "http://www.bottomofthehill.com/20261210.html",
@@ -1132,7 +1032,7 @@
       "date": "2026-12-11",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "title": "Andre Nickatina",
       "url": "http://www.bottomofthehill.com/20261211.html",
       "venue": "Bottom of the Hill"
@@ -1167,6 +1067,16 @@
       "url": "http://www.bottomofthehill.com/20261215.html",
       "venue": "Bottom of the Hill"
     },
+    "bottom-of-the-hill:2026-12-16:sugar-candy-mountain-the-breathing-room-marika-christine": {
+      "date": "2026-12-16",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Sugar Candy Mountain ~ The Breathing Room ~ Marika Christine",
+      "url": "http://www.bottomofthehill.com/20261216.html",
+      "venue": "Bottom of the Hill"
+    },
     "bottom-of-the-hill:2026-12-17:christopher-owens": {
       "date": "2026-12-17",
       "first_seen": "2026-11-02",
@@ -1184,6 +1094,16 @@
       "reminder_notified": false,
       "sold_out": false,
       "title": "Christopher Owens  ~ TBA ~ TBA",
+      "url": "http://www.bottomofthehill.com/20261217.html",
+      "venue": "Bottom of the Hill"
+    },
+    "bottom-of-the-hill:2026-12-17:christopher-owens-trinity-ace-poor-image": {
+      "date": "2026-12-17",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Christopher Owens :: Trinity Ace ~ Poor Image",
       "url": "http://www.bottomofthehill.com/20261217.html",
       "venue": "Bottom of the Hill"
     },
@@ -1205,6 +1125,16 @@
       "sold_out": false,
       "title": "Two Gallants : The Wind-Ups",
       "url": "http://www.bottomofthehill.com/20261218.html",
+      "venue": "Bottom of the Hill"
+    },
+    "bottom-of-the-hill:2026-12-19:like-roses-kiss-the-scientist-ikana": {
+      "date": "2026-12-19",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Like Roses ~ Kiss the Scientist ~ Ikana",
+      "url": "http://www.bottomofthehill.com/20261219.html",
       "venue": "Bottom of the Hill"
     },
     "bottom-of-the-hill:2026-12-20:just-friends-carpool-tunnel-bones-shredder": {
@@ -1347,35 +1277,6 @@
       "url": "http://www.bottomofthehill.com/20261231.html",
       "venue": "Bottom of the Hill"
     },
-    "chase-center:2026-11-25:golden-state-warriors-vs-sacramento-kings": {
-      "date": "2026-11-25",
-      "first_seen": "2026-08-17",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Golden State Warriors vs. Sacramento Kings",
-      "url": "https://www.ticketmaster.com/golden-state-warriors-vs-sacramento-kings-san-francisco-california-11-25-2026/event/1C00650AB397D81F",
-      "venue": "Chase Center"
-    },
-    "chase-center:2026-11-28:journey-final-frontier-tour-an-evening-with": {
-      "date": "2026-11-28",
-      "first_seen": "2026-07-18",
-      "new_notified": true,
-      "reminder_notified": true,
-      "title": "JOURNEY - Final Frontier Tour (An Evening With)",
-      "url": "https://www.ticketmaster.com/journey-final-frontier-tour-an-evening-san-francisco-california-11-28-2026/event/1C006499E0B535ED",
-      "venue": "Chase Center"
-    },
-    "chase-center:2026-11-29:golden-state-warriors-vs-la-clippers": {
-      "date": "2026-11-29",
-      "first_seen": "2026-08-17",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Golden State Warriors vs. LA Clippers",
-      "url": "https://www.ticketmaster.com/golden-state-warriors-vs-la-clippers-san-francisco-california-11-29-2026/event/1C00650AB331D70A",
-      "venue": "Chase Center"
-    },
     "chase-center:2026-12-01:golden-state-warriors-vs-utah-jazz": {
       "date": "2026-12-01",
       "first_seen": "2026-08-17",
@@ -1384,6 +1285,16 @@
       "sold_out": false,
       "title": "Golden State Warriors vs. Utah Jazz",
       "url": "https://www.ticketmaster.com/golden-state-warriors-vs-utah-jazz-san-francisco-california-12-01-2026/event/1C00650AB3A1D834",
+      "venue": "Chase Center"
+    },
+    "chase-center:2026-12-10:golden-state-warriors-vs-denver-nuggets": {
+      "date": "2026-12-10",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": true,
+      "sold_out": false,
+      "title": "Golden State Warriors vs. Denver Nuggets",
+      "url": "https://www.ticketmaster.com/golden-state-warriors-vs-denver-nuggets-san-francisco-california-12-10-2026/event/1C00650AD43D35C2",
       "venue": "Chase Center"
     },
     "chase-center:2026-12-19:top-rank-boxing-haney-vs-paro": {
@@ -1888,7 +1799,7 @@
       "date": "2026-12-04",
       "first_seen": "2026-08-17",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "The String Cheese Incident",
       "url": "https://apeconcerts.com/events/the-string-cheese-incident-261204/",
@@ -1898,7 +1809,7 @@
       "date": "2026-12-05",
       "first_seen": "2026-08-17",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "The String Cheese Incident",
       "url": "https://apeconcerts.com/events/the-string-cheese-incident-261205/",
@@ -1908,7 +1819,7 @@
       "date": "2026-12-08",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": true,
       "title": "Angine de Poitrine",
       "url": "https://apeconcerts.com/events/angine-de-poitrine-261208/",
@@ -2194,51 +2105,11 @@
       "url": "https://apeconcerts.com/events/ben-folds-five-270727/",
       "venue": "Fox Theater"
     },
-    "great-american-music-hall:2026-11-25:andre-nickatina": {
-      "date": "2026-11-25",
-      "first_seen": "2026-11-09",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Andre Nickatina",
-      "url": "https://wl.seetickets.us/event/andre-nickatina/705864?afflky=GreatAmericanMusicHall",
-      "venue": "Great American Music Hall"
-    },
-    "great-american-music-hall:2026-11-27:emma-ruth-rundle": {
-      "date": "2026-11-27",
-      "first_seen": "2026-11-16",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "EMMA RUTH RUNDLE",
-      "url": "https://wl.seetickets.us/event/emma-ruth-rundle/699875?afflky=GreatAmericanMusicHall",
-      "venue": "Great American Music Hall"
-    },
-    "great-american-music-hall:2026-11-28:zepparella-the-led-zeppelin-powerhouse": {
-      "date": "2026-11-28",
-      "first_seen": "2026-11-16",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Zepparella the Led Zeppelin Powerhouse",
-      "url": "https://wl.seetickets.us/event/zepparella-the-led-zeppelin-powerhouse/703222?afflky=GreatAmericanMusicHall",
-      "venue": "Great American Music Hall"
-    },
-    "great-american-music-hall:2026-11-30:a-john-waters-xmas": {
-      "date": "2026-11-30",
-      "first_seen": "2026-11-16",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "A John Waters Xmas",
-      "url": "https://www.eventbrite.com/e/1989687052535?aff=oddtdtcreator",
-      "venue": "Great American Music Hall"
-    },
     "great-american-music-hall:2026-12-06:zorn-medeski-lombardo-awakening-ground-matinee": {
       "date": "2026-12-06",
       "first_seen": "2026-11-16",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "ZORN / MEDESKI / LOMBARDO \"Awakening Ground\" *Matinee*",
       "url": "https://wl.seetickets.us/event/zorn-medeski-lombardo-awakening-ground-matinee/694421?afflky=GreatAmericanMusicHall",
@@ -2248,7 +2119,7 @@
       "date": "2026-12-07",
       "first_seen": "2026-11-23",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "*CANCELLED*  King of Drag",
       "url": "https://wl.seetickets.us/event/cancelled-king-of-drag/701795?afflky=GreatAmericanMusicHall",
@@ -2258,7 +2129,7 @@
       "date": "2026-12-09",
       "first_seen": "2026-11-23",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "The Strike",
       "url": "https://wl.seetickets.us/event/the-strike/704262?afflky=GreatAmericanMusicHall",
@@ -2292,6 +2163,36 @@
       "sold_out": false,
       "title": "82MAJOR",
       "url": "https://www.ticketweb.com/event/2026-82major-82club-out-great-american-music-hall-tickets/14355784",
+      "venue": "Great American Music Hall"
+    },
+    "great-american-music-hall:2026-12-18:the-mother-hips-annual-holiday-show": {
+      "date": "2026-12-18",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "The Mother Hips Annual Holiday Show",
+      "url": "https://wl.seetickets.us/event/the-mother-hips-annual-holiday-show/704853?afflky=GreatAmericanMusicHall",
+      "venue": "Great American Music Hall"
+    },
+    "great-american-music-hall:2026-12-18:the-mother-hips-annual-holiday-show-3-show-pass": {
+      "date": "2026-12-18",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "The Mother Hips Annual Holiday Show *3-Show Pass*",
+      "url": "https://wl.seetickets.us/event/the-mother-hips-annual-holiday-show-3-show-pass/704857?afflky=GreatAmericanMusicHall",
+      "venue": "Great American Music Hall"
+    },
+    "great-american-music-hall:2026-12-19:the-mother-hips-annual-holiday-show": {
+      "date": "2026-12-19",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "The Mother Hips Annual Holiday Show",
+      "url": "https://wl.seetickets.us/event/the-mother-hips-annual-holiday-show/704855?afflky=GreatAmericanMusicHall",
       "venue": "Great American Music Hall"
     },
     "greek-theatre:2027-04-30:remi-wolf": {
@@ -2344,96 +2245,6 @@
       "url": "https://apeconcerts.com/events/sienna-spiro-270907/",
       "venue": "Greek Theatre"
     },
-    "neck-of-the-woods:2026-11-23:salsa-crazy-mondays": {
-      "date": "2026-11-23",
-      "first_seen": "2026-11-09",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Salsa Crazy Mondays",
-      "url": "https://www.neckofthewoodssf.com/tm-event/salsa-crazy-mondays-16/",
-      "venue": "Neck of the Woods"
-    },
-    "neck-of-the-woods:2026-11-24:karaoke-tuesday": {
-      "date": "2026-11-24",
-      "first_seen": "2026-11-16",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Karaoke Tuesday",
-      "url": "https://www.neckofthewoodssf.com/tm-event/karaoke-tuesday-21/",
-      "venue": "Neck of the Woods"
-    },
-    "neck-of-the-woods:2026-11-25:neck-of-the-woods-sf-open-mic-wednesdays": {
-      "date": "2026-11-25",
-      "first_seen": "2026-11-16",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Neck of the Woods SF Open Mic Wednesdays",
-      "url": "https://www.neckofthewoodssf.com/tm-event/neck-of-the-woods-sf-open-mic-wednesdays-47/",
-      "venue": "Neck of the Woods"
-    },
-    "neck-of-the-woods:2026-11-26:clement-st-comedy": {
-      "date": "2026-11-26",
-      "first_seen": "2026-11-16",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Clement St Comedy",
-      "url": "https://www.neckofthewoodssf.com/tm-event/clement-st-comedy-17/",
-      "venue": "Neck of the Woods"
-    },
-    "neck-of-the-woods:2026-11-27:flipabeatclub-presents-wav-forum-4th-fridays-at-neck-of-the-woods-sf": {
-      "date": "2026-11-27",
-      "first_seen": "2026-11-16",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "FlipABeatClub Presents: WAV Forum 4th Fridays at Neck of the Woods SF",
-      "url": "https://www.neckofthewoodssf.com/tm-event/flipabeatclub-presents-wav-forum-4th-fridays-at-neck-of-the-woods-sf/",
-      "venue": "Neck of the Woods"
-    },
-    "neck-of-the-woods:2026-11-28:cartoon-hearts-amity-st-trip-dive-zacc-and-the-scissorlips": {
-      "date": "2026-11-28",
-      "first_seen": "2026-11-16",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Cartoon Hearts, Amity St., Trip Dive, Zacc and the scissorlips",
-      "url": "https://www.neckofthewoodssf.com/tm-event/cartoon-hearts-amity-st-trip-dive-zacc-and-the-scissorlips/",
-      "venue": "Neck of the Woods"
-    },
-    "neck-of-the-woods:2026-11-28:cartoon-hearts-amity-st-trip-drive-zacc-the-scissorlips": {
-      "date": "2026-11-28",
-      "first_seen": "2026-11-16",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Cartoon Hearts/ Amity St./ Trip Drive/ Zacc & The Scissorlips",
-      "url": "https://www.neckofthewoodssf.com/tm-event/cartoon-hearts-amity-st-trip-drive-zacc-the-scissorlips/",
-      "venue": "Neck of the Woods"
-    },
-    "neck-of-the-woods:2026-11-28:thus-spoke-zarathustra-destroy-all-humans-what-i-bleed-is-yours-fall-of-the-king": {
-      "date": "2026-11-28",
-      "first_seen": "2026-11-16",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Thus Spoke Zarathustra/ Destroy All! Humans/ What I Bleed Is Yours/ Fall of the King",
-      "url": "https://www.neckofthewoodssf.com/tm-event/thus-spoke-zarathustra-destroy-all-humans-what-i-bleed-is-yours-fall-of-the-king/",
-      "venue": "Neck of the Woods"
-    },
-    "neck-of-the-woods:2026-11-30:salsa-crazy-mondays": {
-      "date": "2026-11-30",
-      "first_seen": "2026-11-16",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Salsa Crazy Mondays",
-      "url": "https://www.neckofthewoodssf.com/tm-event/salsa-crazy-mondays-17/",
-      "venue": "Neck of the Woods"
-    },
     "neck-of-the-woods:2026-12-01:karaoke-tuesday": {
       "date": "2026-12-01",
       "first_seen": "2026-11-16",
@@ -2478,7 +2289,7 @@
       "date": "2026-12-04",
       "first_seen": "2026-11-23",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Buzzed Lightbeer, Blood Sugar, Leer, For Horses",
       "url": "https://www.neckofthewoodssf.com/tm-event/buzzed-lightbeer-blood-sugar-leer-for-horses/",
@@ -2488,7 +2299,7 @@
       "date": "2026-12-04",
       "first_seen": "2026-11-23",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Buzzed Lightbeer/ Bloodsugar/ Leer/ For Horses",
       "url": "https://www.neckofthewoodssf.com/tm-event/buzzed-lightbeer-bloodsugar-leer-for-horses/",
@@ -2498,7 +2309,7 @@
       "date": "2026-12-04",
       "first_seen": "2026-11-23",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Sleepyhead",
       "url": "https://www.neckofthewoodssf.com/tm-event/sleepyhead/",
@@ -2508,7 +2319,7 @@
       "date": "2026-12-05",
       "first_seen": "2026-11-23",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Slow Joy/ aWannabe/ TBA",
       "url": "https://www.neckofthewoodssf.com/tm-event/slow-joy-awannabe-tba/",
@@ -2518,7 +2329,7 @@
       "date": "2026-12-06",
       "first_seen": "2026-11-23",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "my point of you/ Star 99/ Grad Nite/16-millimeter shrine",
       "url": "https://www.neckofthewoodssf.com/tm-event/my-point-of-you-star-99-grad-nite-16-millimeter-shrine/",
@@ -2528,66 +2339,87 @@
       "date": "2026-12-07",
       "first_seen": "2026-11-23",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Salsa Crazy Mondays",
       "url": "https://www.neckofthewoodssf.com/tm-event/salsa-crazy-mondays-18/",
       "venue": "Neck of the Woods"
     },
-    "regency-ballroom:2026-11-23:gary-numan": {
-      "date": "2026-11-23",
-      "first_seen": "2026-07-18",
-      "new_notified": true,
-      "reminder_notified": true,
-      "title": "Gary Numan",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A708Fp",
-      "venue": "Regency Ballroom"
-    },
-    "regency-ballroom:2026-11-24:the-amity-affliction-w-blessthefall": {
-      "date": "2026-11-24",
-      "first_seen": "2026-08-03",
+    "neck-of-the-woods:2026-12-08:karaoke-tuesday": {
+      "date": "2026-12-08",
+      "first_seen": "2026-12-01",
       "new_notified": true,
       "reminder_notified": true,
       "sold_out": false,
-      "title": "The Amity Affliction w/ blessthefall",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J31_",
-      "venue": "Regency Ballroom"
+      "title": "Karaoke Tuesday",
+      "url": "https://www.neckofthewoodssf.com/tm-event/karaoke-tuesday-23/",
+      "venue": "Neck of the Woods"
     },
-    "regency-ballroom:2026-11-25:the-wrecks-w-worry-club": {
-      "date": "2026-11-25",
-      "first_seen": "2026-08-03",
+    "neck-of-the-woods:2026-12-09:neck-of-the-woods-sf-open-mic-wednesdays": {
+      "date": "2026-12-09",
+      "first_seen": "2026-12-01",
       "new_notified": true,
       "reminder_notified": true,
       "sold_out": false,
-      "title": "The Wrecks w/ Worry Club",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PUFI",
-      "venue": "Regency Ballroom"
+      "title": "Neck of the Woods SF Open Mic Wednesdays",
+      "url": "https://www.neckofthewoodssf.com/tm-event/neck-of-the-woods-sf-open-mic-wednesdays-49/",
+      "venue": "Neck of the Woods"
     },
-    "regency-ballroom:2026-11-27:amtrac": {
-      "date": "2026-11-27",
-      "first_seen": "2026-08-31",
+    "neck-of-the-woods:2026-12-10:clement-st-comedy": {
+      "date": "2026-12-10",
+      "first_seen": "2026-12-01",
       "new_notified": true,
       "reminder_notified": true,
       "sold_out": false,
-      "title": "Amtrac",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAve8b",
-      "venue": "Regency Ballroom"
+      "title": "Clement St Comedy",
+      "url": "https://www.neckofthewoodssf.com/tm-event/clement-st-comedy-19/",
+      "venue": "Neck of the Woods"
     },
-    "regency-ballroom:2026-11-28:devault-18-and-over": {
-      "date": "2026-11-28",
-      "first_seen": "2026-08-03",
+    "neck-of-the-woods:2026-12-11:pig-city-p-o-s-mob-straggler-panic": {
+      "date": "2026-12-11",
+      "first_seen": "2026-12-01",
       "new_notified": true,
       "reminder_notified": true,
       "sold_out": false,
-      "title": "Devault (18 and Over)",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PgGw",
-      "venue": "Regency Ballroom"
+      "title": "Pig City/ P.O.S./ MOB/ Straggler/ Panic",
+      "url": "https://www.neckofthewoodssf.com/tm-event/pig-city-p-o-s-mob-straggler-panic/",
+      "venue": "Neck of the Woods"
+    },
+    "neck-of-the-woods:2026-12-11:sleepwalk-drought-no-lights-caged-view": {
+      "date": "2026-12-11",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": true,
+      "sold_out": false,
+      "title": "Sleepwalk/ Drought/ No Lights Caged View",
+      "url": "https://www.neckofthewoodssf.com/tm-event/sleepwalk-drought-no-lights-caged-view/",
+      "venue": "Neck of the Woods"
+    },
+    "neck-of-the-woods:2026-12-12:after-party-for-daine": {
+      "date": "2026-12-12",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "AFTER PARTY FOR DAINE",
+      "url": "https://www.neckofthewoodssf.com/tm-event/after-party-for-daine/",
+      "venue": "Neck of the Woods"
+    },
+    "neck-of-the-woods:2026-12-12:daine-eilish-constance": {
+      "date": "2026-12-12",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": true,
+      "title": "Daine/ Eilish Constance",
+      "url": "https://www.neckofthewoodssf.com/tm-event/daine/",
+      "venue": "Neck of the Woods"
     },
     "regency-ballroom:2026-12-06:ripe": {
       "date": "2026-12-06",
       "first_seen": "2026-09-21",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Ripe",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv4Ft",
@@ -2613,6 +2445,36 @@
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeojN",
       "venue": "Regency Ballroom"
     },
+    "regency-ballroom:2027-01-22:swimming-paul-18-and-over": {
+      "date": "2027-01-22",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Swimming Paul (18 and Over)",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7b-k",
+      "venue": "Regency Ballroom"
+    },
+    "regency-ballroom:2027-01-23:club-90-s-presents-glee-night-18-and-over": {
+      "date": "2027-01-23",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Club 90's Presents Glee Night (18 and Over)",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAF8d",
+      "venue": "Regency Ballroom"
+    },
+    "regency-ballroom:2027-01-29:dumb-nathan-fielder-rave-18-and-over": {
+      "date": "2027-01-29",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Dumb Nathan Fielder Rave (18 and Over)",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_u3",
+      "venue": "Regency Ballroom"
+    },
     "regency-ballroom:2027-02-05:twinsick-ages-18": {
       "date": "2027-02-05",
       "first_seen": "2026-09-28",
@@ -2621,6 +2483,26 @@
       "sold_out": false,
       "title": "TWINSICK - Ages 18+",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvgPd",
+      "venue": "Regency Ballroom"
+    },
+    "regency-ballroom:2027-02-06:camoufly-18-and-over": {
+      "date": "2027-02-06",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "camoufly (18 and Over)",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAKvp",
+      "venue": "Regency Ballroom"
+    },
+    "regency-ballroom:2027-02-13:interplanetary-criminal-18-and-over": {
+      "date": "2027-02-13",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Interplanetary Criminal (18 and Over)",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7P0e",
       "venue": "Regency Ballroom"
     },
     "regency-ballroom:2027-02-18:blue-october": {
@@ -2640,6 +2522,36 @@
       "sold_out": false,
       "title": "Eluveitie w/ NiNi",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe7Cd",
+      "venue": "Regency Ballroom"
+    },
+    "regency-ballroom:2027-03-07:currents-w-vana": {
+      "date": "2027-03-07",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Currents w/ Vana",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk_3",
+      "venue": "Regency Ballroom"
+    },
+    "regency-ballroom:2027-03-18:jersey-18-and-over": {
+      "date": "2027-03-18",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Jersey (18 and Over)",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7EOs",
+      "venue": "Regency Ballroom"
+    },
+    "regency-ballroom:2027-03-29:hyukoh": {
+      "date": "2027-03-29",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Hyukoh",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAPu9",
       "venue": "Regency Ballroom"
     },
     "regency-ballroom:2027-04-20:brakence": {
@@ -2682,6 +2594,16 @@
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAZ0v",
       "venue": "Regency Ballroom"
     },
+    "regency-ballroom:2027-05-15:the-wombats-w-the-lathums": {
+      "date": "2027-05-15",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "The Wombats w/ The Lathums",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7tA3",
+      "venue": "Regency Ballroom"
+    },
     "regency-ballroom:2027-05-18:enjambre": {
       "date": "2027-05-18",
       "first_seen": "2026-11-09",
@@ -2700,6 +2622,16 @@
       "sold_out": false,
       "title": "Till Lindemann - 18+",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAfZp",
+      "venue": "Regency Ballroom"
+    },
+    "regency-ballroom:2027-06-11:she-past-away": {
+      "date": "2027-06-11",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "She Past Away",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA73ed",
       "venue": "Regency Ballroom"
     },
     "rickshaw-stop:2026-12-02:l-rain": {
@@ -2726,7 +2658,7 @@
       "date": "2026-12-04",
       "first_seen": "2026-09-28",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "NIKO RUBIO",
       "url": "https://wl.eventim.us/event/niko-rubio/705835?afflky=POPSCENEPresents&__cf_chl_tk=p7zHdF.q5pqJivGh_jjT1.rtJxvrGmAY8VOmdp3pwOA-1790120626-1.0.1.1-6izwa1cQ7t_JV7QryuR.71Z5fKuXyL7ukn7IP3PMIZE",
@@ -2736,7 +2668,7 @@
       "date": "2026-12-05",
       "first_seen": "2026-09-14",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "ALISON'S HALO",
       "url": "https://wl.seetickets.us/event/alisons-halo/704948?afflky=RickshawStop",
@@ -2746,7 +2678,7 @@
       "date": "2026-12-09",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "JESSICA LEA MAYFIELD",
       "url": "https://wl.seetickets.us/event/jessica-lea-mayfield/698043?afflky=RickshawStop",
@@ -2756,7 +2688,7 @@
       "date": "2026-12-09",
       "first_seen": "2026-10-05",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "JESSICA LEA MAYFIELD CANCELLED",
       "url": "https://wl.seetickets.us/event/jessica-lea-mayfield-cancelled/698043?afflky=RickshawStop",
@@ -2766,7 +2698,7 @@
       "date": "2026-12-10",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "OLIVER HAZARD",
       "url": "https://wl.seetickets.us/event/oliver-hazard/694276?afflky=RickshawStop",
@@ -2776,7 +2708,7 @@
       "date": "2026-12-11",
       "first_seen": "2026-08-24",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Graham Hunt / 9Million (co-headline)",
       "url": "https://wl.seetickets.us/event/graham-hunt-9million-co-headline/702096?afflky=RickshawStop",
@@ -2902,72 +2834,6 @@
       "url": "https://urldefense.com/v3/__https://wl.eventim.us/event/paloma-morphy/689810?afflky=POPSCENEPresents__;!!AEl5w8WD!pDQPuTyGaZB85bnLDZ_3dvt46vSPVodQTvxf0kqgBrWAYCxVlef2T6-kBW9vRcXZB5DR1R2tiKcBLIzU0KYFvMs1kbZ3BAE$",
       "venue": "Rickshaw Stop"
     },
-    "sf-symphony-davies-symphony-hall:2026-11-24:the-nightmare-before-christmas": {
-      "date": "2026-11-24",
-      "first_seen": "2026-07-18",
-      "new_notified": true,
-      "reminder_notified": true,
-      "title": "The Nightmare Before Christmas",
-      "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/The-Nightmare-Before-Christmas",
-      "venue": "SF Symphony (Davies Symphony Hall)"
-    },
-    "sf-symphony-davies-symphony-hall:2026-11-24:the-nightmare-before-christmas-film-with-live-orchestra": {
-      "date": "2026-11-24",
-      "first_seen": "2026-11-16",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "The Nightmare Before Christmas\u2014Film with Live Orchestra",
-      "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/The-Nightmare-Before-Christmas",
-      "venue": "SF Symphony (Davies Symphony Hall)"
-    },
-    "sf-symphony-davies-symphony-hall:2026-11-27:hook-in-concert": {
-      "date": "2026-11-27",
-      "first_seen": "2026-07-18",
-      "new_notified": true,
-      "reminder_notified": true,
-      "title": "Hook in Concert",
-      "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Hook",
-      "venue": "SF Symphony (Davies Symphony Hall)"
-    },
-    "sf-symphony-davies-symphony-hall:2026-11-27:hook-in-concert-film-with-live-orchestra": {
-      "date": "2026-11-27",
-      "first_seen": "2026-11-16",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Hook in Concert\u2014Film with Live Orchestra",
-      "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Hook",
-      "venue": "SF Symphony (Davies Symphony Hall)"
-    },
-    "sf-symphony-davies-symphony-hall:2026-11-28:hook-in-concert": {
-      "date": "2026-11-28",
-      "first_seen": "2026-07-18",
-      "new_notified": true,
-      "reminder_notified": true,
-      "title": "Hook in Concert",
-      "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Hook",
-      "venue": "SF Symphony (Davies Symphony Hall)"
-    },
-    "sf-symphony-davies-symphony-hall:2026-11-28:hook-in-concert-film-with-live-orchestra": {
-      "date": "2026-11-28",
-      "first_seen": "2026-11-16",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Hook in Concert\u2014Film with Live Orchestra",
-      "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Hook",
-      "venue": "SF Symphony (Davies Symphony Hall)"
-    },
-    "sf-symphony-davies-symphony-hall:2026-11-30:hilary-hahn-trio": {
-      "date": "2026-11-30",
-      "first_seen": "2026-07-18",
-      "new_notified": true,
-      "reminder_notified": true,
-      "title": "Hilary Hahn Trio",
-      "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Hilary-Hahn-Trio",
-      "venue": "SF Symphony (Davies Symphony Hall)"
-    },
     "sf-symphony-davies-symphony-hall:2026-12-02:pink-martini-with-the-sf-symphony": {
       "date": "2026-12-02",
       "first_seen": "2026-07-18",
@@ -2981,7 +2847,7 @@
       "date": "2026-12-04",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "title": "Handel Messiah",
       "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Handel-Messiah",
       "venue": "SF Symphony (Davies Symphony Hall)"
@@ -2990,7 +2856,7 @@
       "date": "2026-12-05",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "title": "Handel Messiah",
       "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Handel-Messiah",
       "venue": "SF Symphony (Davies Symphony Hall)"
@@ -2999,7 +2865,7 @@
       "date": "2026-12-06",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "title": "Deck the Hall Holiday Concert",
       "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Deck-The-Hall",
       "venue": "SF Symphony (Davies Symphony Hall)"
@@ -3008,7 +2874,7 @@
       "date": "2026-12-06",
       "first_seen": "2026-08-24",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Deck the Hall Signature Fundraiser",
       "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Deck-The-Hall-Fundraiser",
@@ -3018,7 +2884,7 @@
       "date": "2026-12-06",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "title": "Holiday Brass",
       "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Holiday-Brass",
       "venue": "SF Symphony (Davies Symphony Hall)"
@@ -3027,7 +2893,7 @@
       "date": "2026-12-09",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "title": "Home for the Holidays",
       "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Home-for-the-Holidays",
       "venue": "SF Symphony (Davies Symphony Hall)"
@@ -3036,7 +2902,7 @@
       "date": "2026-12-10",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "title": "Dr. Seuss\u2019s How the Grinch Stole Christmas",
       "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Grinch",
       "venue": "SF Symphony (Davies Symphony Hall)"
@@ -3045,7 +2911,7 @@
       "date": "2026-12-10",
       "first_seen": "2026-11-16",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Dr. Seuss\u2019s How the Grinch Stole Christmas\u2014Film with Live Orchestra",
       "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Grinch",
@@ -3055,7 +2921,7 @@
       "date": "2026-12-11",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "title": "Dr. Seuss\u2019s How the Grinch Stole Christmas",
       "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Grinch",
       "venue": "SF Symphony (Davies Symphony Hall)"
@@ -3064,7 +2930,7 @@
       "date": "2026-12-11",
       "first_seen": "2026-11-16",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Dr. Seuss\u2019s How the Grinch Stole Christmas\u2014Film with Live Orchestra",
       "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Grinch",
@@ -4130,56 +3996,6 @@
       "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Bronfman-Plays-Rachmaninoff",
       "venue": "SF Symphony (Davies Symphony Hall)"
     },
-    "sfjazz:2026-11-27:jason-marsalis-quartet": {
-      "date": "2026-11-27",
-      "first_seen": "2026-08-10",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Jason Marsalis Quartet",
-      "url": "https://www.sfjazz.org/tickets/productions/26-27/jason-marsalis-quartet-w-vanisha-gould/",
-      "venue": "SFJAZZ"
-    },
-    "sfjazz:2026-11-28:edmar-casta-eda-germ-n-l-pez": {
-      "date": "2026-11-28",
-      "first_seen": "2026-09-07",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Edmar Casta\u00f1eda / Germ\u00e1n L\u00f3pez",
-      "url": "https://www.sfjazz.org/tickets/productions/26-27/edmar-castaneda-german-lopez/",
-      "venue": "SFJAZZ"
-    },
-    "sfjazz:2026-11-28:edmar-castaneda-germ-n-l-pez": {
-      "date": "2026-11-28",
-      "first_seen": "2026-08-10",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Edmar Castaneda / Germ\u00e1n L\u00f3pez",
-      "url": "https://www.sfjazz.org/tickets/productions/26-27/edmar-castaneda-german-lopez/",
-      "venue": "SFJAZZ"
-    },
-    "sfjazz:2026-11-28:kazemde-george-trio": {
-      "date": "2026-11-28",
-      "first_seen": "2026-08-10",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Kazemde George Trio",
-      "url": "https://www.sfjazz.org/tickets/productions/26-27/kazemde-george-trio/",
-      "venue": "SFJAZZ"
-    },
-    "sfjazz:2026-11-29:swing-into-the-holidays": {
-      "date": "2026-11-29",
-      "first_seen": "2026-08-10",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Swing Into The Holidays",
-      "url": "https://www.sfjazz.org/tickets/productions/26-27/swing-into-the-holidays-caity-gyorgy-christian-wiggs/",
-      "venue": "SFJAZZ"
-    },
     "sfjazz:2026-12-02:the-bad-plus": {
       "date": "2026-12-02",
       "first_seen": "2026-08-03",
@@ -4204,7 +4020,7 @@
       "date": "2026-12-04",
       "first_seen": "2026-08-03",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Jake Shimabukuro",
       "url": "https://www.sfjazz.org/tickets/productions/26-27/jake-shimabukuro/",
@@ -4214,7 +4030,7 @@
       "date": "2026-12-05",
       "first_seen": "2026-08-03",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Jake Shimabukuro",
       "url": "https://www.sfjazz.org/tickets/productions/26-27/jake-shimabukuro/",
@@ -4224,7 +4040,7 @@
       "date": "2026-12-06",
       "first_seen": "2026-08-03",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Jake Shimabukuro",
       "url": "https://www.sfjazz.org/tickets/productions/26-27/jake-shimabukuro/",
@@ -4234,7 +4050,7 @@
       "date": "2026-12-11",
       "first_seen": "2026-08-03",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Kenny Garrett",
       "url": "https://www.sfjazz.org/tickets/productions/26-27/kenny-garrett/",
@@ -5330,56 +5146,6 @@
       "url": "https://www.sfjazz.org/tickets/productions/26-27/chucho-valdes/",
       "venue": "SFJAZZ"
     },
-    "the-castro:2026-11-23:la-bola-negra": {
-      "date": "2026-11-23",
-      "first_seen": "2026-10-12",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": true,
-      "title": "La Bola Negra",
-      "url": "https://apeconcerts.com/events/la-bola-negra-261123/",
-      "venue": "The Castro"
-    },
-    "the-castro:2026-11-24:the-music-of-hey-arnold-live-feat-jim-lang-and-the-ps-118-allstars": {
-      "date": "2026-11-24",
-      "first_seen": "2026-08-24",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": true,
-      "title": "The Music of Hey Arnold Live! Feat. Jim Lang and the PS 118 AllStars",
-      "url": "https://apeconcerts.com/events/hey-arnold-261124/",
-      "venue": "The Castro"
-    },
-    "the-castro:2026-11-25:the-music-of-hey-arnold-live-feat-jim-lang-and-the-ps-118-allstars": {
-      "date": "2026-11-25",
-      "first_seen": "2026-08-31",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "The Music of Hey Arnold Live! Feat. Jim Lang and The PS 118 AllStars",
-      "url": "https://apeconcerts.com/events/hey-arnold-261125/",
-      "venue": "The Castro"
-    },
-    "the-castro:2026-11-29:dweezil-zappa": {
-      "date": "2026-11-29",
-      "first_seen": "2026-07-18",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Dweezil Zappa",
-      "url": "https://apeconcerts.com/events/dweezil-zappa-261129/",
-      "venue": "The Castro"
-    },
-    "the-castro:2026-11-30:julio-torres-something-new": {
-      "date": "2026-11-30",
-      "first_seen": "2026-10-05",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": true,
-      "title": "Julio Torres: Something New",
-      "url": "https://apeconcerts.com/events/julio-torres-261130/",
-      "venue": "The Castro"
-    },
     "the-castro:2026-12-01:small-town-gay-bar": {
       "date": "2026-12-01",
       "first_seen": "2026-10-19",
@@ -5414,8 +5180,8 @@
       "date": "2026-12-05",
       "first_seen": "2026-08-24",
       "new_notified": true,
-      "reminder_notified": false,
-      "sold_out": false,
+      "reminder_notified": true,
+      "sold_out": true,
       "title": "Marc Maron: Yammering into the Void Tour",
       "url": "https://apeconcerts.com/events/marc-maron-261205-late/",
       "venue": "The Castro"
@@ -5424,7 +5190,7 @@
       "date": "2026-12-06",
       "first_seen": "2026-09-21",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": true,
       "title": "Circle Jerks x Repo Man",
       "url": "https://apeconcerts.com/events/circle-jerks-x-repo-man-261206/",
@@ -5434,7 +5200,7 @@
       "date": "2026-12-07",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": true,
       "title": "Angine de Poitrine",
       "url": "https://apeconcerts.com/events/angine-de-poitrine-261207/",
@@ -5444,7 +5210,7 @@
       "date": "2026-12-08",
       "first_seen": "2026-08-17",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": true,
       "title": "Frost Children",
       "url": "https://apeconcerts.com/events/frost-children-261208/",
@@ -5454,7 +5220,7 @@
       "date": "2026-12-09",
       "first_seen": "2026-11-16",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "BEA ARTHUR: THE DOCUMENTARY \u2013 \u201cI\u2019ve Done Everything Except Porn\u201d",
       "url": "https://apeconcerts.com/events/bea-arthur-261209/",
@@ -5464,7 +5230,7 @@
       "date": "2026-12-10",
       "first_seen": "2026-11-16",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Rango",
       "url": "https://apeconcerts.com/events/rango-261210/",
@@ -5474,7 +5240,7 @@
       "date": "2026-12-10",
       "first_seen": "2026-07-27",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "RAVEN: Second To None Live",
       "url": "https://apeconcerts.com/events/raven-261210/",
@@ -5484,7 +5250,7 @@
       "date": "2026-12-11",
       "first_seen": "2026-09-28",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Lucius",
       "url": "https://apeconcerts.com/events/lucius-261211/",
@@ -6030,36 +5796,6 @@
       "url": "https://apeconcerts.com/events/marsh-270710/",
       "venue": "The Castro"
     },
-    "the-chapel:2026-11-25:moonalice": {
-      "date": "2026-11-25",
-      "first_seen": "2026-10-19",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Moonalice",
-      "url": "https://wl.seetickets.us/event/moonalice/708306?afflky=TheChapel",
-      "venue": "The Chapel"
-    },
-    "the-chapel:2026-11-27:sleepless-nights-xx-a-tribute-to-gram-parsons": {
-      "date": "2026-11-27",
-      "first_seen": "2026-10-12",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Sleepless Nights XX: A Tribute to Gram Parsons",
-      "url": "https://wl.seetickets.us/event/sleepless-nights-xx-a-tribute-to-gram-parsons/707714?afflky=TheChapel",
-      "venue": "The Chapel"
-    },
-    "the-chapel:2026-11-28:petty-theft": {
-      "date": "2026-11-28",
-      "first_seen": "2026-09-21",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Petty Theft",
-      "url": "https://wl.seetickets.us/event/Petty-Theft/705785?afflky=TheChapel",
-      "venue": "The Chapel"
-    },
     "the-chapel:2026-12-01:gauri-b-years-in-the-breaking": {
       "date": "2026-12-01",
       "first_seen": "2026-08-03",
@@ -6074,7 +5810,7 @@
       "date": "2026-12-07",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Buck Meek",
       "url": "https://wl.seetickets.us/event/buck-meek/681148?afflky=TheChapel",
@@ -6105,7 +5841,7 @@
       "first_seen": "2026-09-14",
       "new_notified": true,
       "reminder_notified": false,
-      "sold_out": false,
+      "sold_out": true,
       "title": "RAMONES X",
       "url": "https://wl.seetickets.us/event/ramones-x/705091?afflky=TheChapel",
       "venue": "The Chapel"
@@ -6255,7 +5991,7 @@
       "first_seen": "2026-10-19",
       "new_notified": true,
       "reminder_notified": false,
-      "sold_out": false,
+      "sold_out": true,
       "title": "Ty Segall",
       "url": "https://wl.seetickets.us/event/ty-segall/707701?afflky=TheChapel",
       "venue": "The Chapel"
@@ -6460,26 +6196,6 @@
       "url": "https://wl.seetickets.us/event/OSEES/709830?afflky=TheChapel",
       "venue": "The Chapel"
     },
-    "the-fillmore:2026-11-23:cocorosie": {
-      "date": "2026-11-23",
-      "first_seen": "2026-08-31",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "CocoRosie",
-      "url": "https://www.livenation.com/event/G5vYZ_okBBScK/cocorosie",
-      "venue": "The Fillmore"
-    },
-    "the-fillmore:2026-11-28:jackie-greene": {
-      "date": "2026-11-28",
-      "first_seen": "2026-09-14",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Jackie Greene",
-      "url": "https://www.livenation.com/event/G5vYZ_oJn_sZF/jackie-greene",
-      "venue": "The Fillmore"
-    },
     "the-fillmore:2026-12-02:eloise-the-drama-queen-tour": {
       "date": "2026-12-02",
       "first_seen": "2026-08-31",
@@ -6504,7 +6220,7 @@
       "date": "2026-12-06",
       "first_seen": "2026-09-14",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Matt Rogers: THIS TIME IT'S *REALLY* CHRISTMAS Tour",
       "url": "https://www.livenation.com/event/G5vYZ_omi5MSo/matt-rogers-this-time-it-s-really-christmas-tour",
@@ -6514,7 +6230,7 @@
       "date": "2026-12-09",
       "first_seen": "2026-09-07",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Sanctuary Park Tour: Celebrating 40 Years of The Jayhawks ",
       "url": "https://www.livenation.com/event/G5vYZ_ud64RQU/sanctuary-park-tour-celebrating-40-years-of-the-jayhawks",
@@ -6524,7 +6240,7 @@
       "date": "2026-12-10",
       "first_seen": "2026-09-07",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Strawberry Guy",
       "url": "https://www.livenation.com/event/G5vYZ_53UKNHh/strawberry-guy",
@@ -6534,7 +6250,7 @@
       "date": "2026-12-11",
       "first_seen": "2026-09-14",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Jorma Kaukonen",
       "url": "https://www.livenation.com/event/G5vYZ_3kAZh9E/jorma-kaukonen",
@@ -6930,6 +6646,56 @@
       "url": "https://www.livenation.com/event/G5vYZ_FJIGjct/french-79-close-to-the-giants",
       "venue": "The Fillmore"
     },
+    "the-fillmore:2027-05-09:an-evening-with-wilco-5-show-ticket": {
+      "date": "2027-05-09",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "An Evening with Wilco - 5 Show Ticket",
+      "url": "https://www.livenation.com/event/G5vYZ_91UaoOK/an-evening-with-wilco-5-show-ticket",
+      "venue": "The Fillmore"
+    },
+    "the-fillmore:2027-05-09:an-evening-with-wilco-wilcoworld-tour-2027": {
+      "date": "2027-05-09",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "An Evening with Wilco - Wilcoworld Tour 2027",
+      "url": "https://www.livenation.com/event/G5vYZ_91UdvLd/an-evening-with-wilco-wilcoworld-tour-2027",
+      "venue": "The Fillmore"
+    },
+    "the-fillmore:2027-05-10:an-evening-with-wilco-wilcoworld-tour-2027": {
+      "date": "2027-05-10",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "An Evening with Wilco - Wilcoworld Tour 2027",
+      "url": "https://www.livenation.com/event/G5vYZ_91U7oLu/an-evening-with-wilco-wilcoworld-tour-2027",
+      "venue": "The Fillmore"
+    },
+    "the-fillmore:2027-05-11:an-evening-with-wilco-wilcoworld-tour-2027": {
+      "date": "2027-05-11",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "An Evening with Wilco - Wilcoworld Tour 2027",
+      "url": "https://www.livenation.com/event/G5vYZ_91UA-Lb/an-evening-with-wilco-wilcoworld-tour-2027",
+      "venue": "The Fillmore"
+    },
+    "the-fillmore:2027-05-13:an-evening-with-wilco-wilcoworld-tour-2027": {
+      "date": "2027-05-13",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "An Evening with Wilco - Wilcoworld Tour 2027",
+      "url": "https://www.livenation.com/event/G5vYZ_91UksLi/an-evening-with-wilco-wilcoworld-tour-2027",
+      "venue": "The Fillmore"
+    },
     "the-fillmore:2027-05-16:leo-middea": {
       "date": "2027-05-16",
       "first_seen": "2026-11-23",
@@ -6949,46 +6715,6 @@
       "title": "Midnight Generation - Rooted Tour 2027",
       "url": "https://www.livenation.com/event/G5vYZ_pG510Al/midnight-generation-rooted-tour-2027",
       "venue": "The Fillmore"
-    },
-    "the-independent:2026-11-25:1-umbrella": {
-      "date": "2026-11-25",
-      "first_seen": "2026-09-21",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "1 Umbrella",
-      "url": "https://apeconcerts.com/events/1-umbrella-261125/",
-      "venue": "The Independent"
-    },
-    "the-independent:2026-11-27:o-flynn": {
-      "date": "2026-11-27",
-      "first_seen": "2026-08-24",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "O\u2019Flynn",
-      "url": "https://apeconcerts.com/events/oflynn-261127/",
-      "venue": "The Independent"
-    },
-    "the-independent:2026-11-28:oden-fatzo-live": {
-      "date": "2026-11-28",
-      "first_seen": "2026-09-21",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Oden & Fatzo Live",
-      "url": "https://apeconcerts.com/events/oden-and-fatzo-261128/",
-      "venue": "The Independent"
-    },
-    "the-independent:2026-11-30:unkle": {
-      "date": "2026-11-30",
-      "first_seen": "2026-09-21",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "UNKLE",
-      "url": "https://apeconcerts.com/events/unkle-261130/",
-      "venue": "The Independent"
     },
     "the-independent:2026-12-02:the-buttertones": {
       "date": "2026-12-02",
@@ -7014,7 +6740,7 @@
       "date": "2026-12-04",
       "first_seen": "2026-10-19",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Nirosta Steel",
       "url": "https://apeconcerts.com/events/nirosta-steel-261204/",
@@ -7024,7 +6750,7 @@
       "date": "2026-12-05",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Dragon Smoke",
       "url": "https://apeconcerts.com/events/dragon-smoke-261205/",
@@ -7034,7 +6760,7 @@
       "date": "2026-12-06",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Fireworks",
       "url": "https://apeconcerts.com/events/fireworks-261206/",
@@ -7044,7 +6770,7 @@
       "date": "2026-12-07",
       "first_seen": "2026-11-02",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Lazer Dim 700",
       "url": "https://apeconcerts.com/events/lazer-dim-700/",
@@ -7054,7 +6780,7 @@
       "date": "2026-12-08",
       "first_seen": "2026-08-24",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Wishy",
       "url": "https://apeconcerts.com/events/wishy-261208/",
@@ -7064,8 +6790,8 @@
       "date": "2026-12-09",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
-      "sold_out": false,
+      "reminder_notified": true,
+      "sold_out": true,
       "title": "feeble little horse",
       "url": "https://apeconcerts.com/events/feeble-little-horse-261209/",
       "venue": "The Independent"
@@ -7074,8 +6800,8 @@
       "date": "2026-12-10",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
-      "sold_out": true,
+      "reminder_notified": true,
+      "sold_out": false,
       "title": "feeble little horse",
       "url": "https://apeconcerts.com/events/feeble-little-horse-261210/",
       "venue": "The Independent"
@@ -7084,7 +6810,7 @@
       "date": "2026-12-11",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "THE BOBBY LEES",
       "url": "https://apeconcerts.com/events/the-bobby-lees-261211/",
@@ -7135,7 +6861,7 @@
       "first_seen": "2026-09-28",
       "new_notified": true,
       "reminder_notified": false,
-      "sold_out": false,
+      "sold_out": true,
       "title": "Labiahead",
       "url": "https://apeconcerts.com/events/labiahead-261216/",
       "venue": "The Independent"
@@ -7953,7 +7679,7 @@
       "date": "2026-12-05",
       "first_seen": "2026-07-27",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "TRIVIUM: CROWN IN THE GRAVE WORLD TOUR",
       "url": "https://www.livenation.com/event/G5vYZ_2ejmndl/trivium-crown-in-the-grave-world-tour",
@@ -7963,7 +7689,7 @@
       "date": "2026-12-11",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "title": "Matteo Lane: We Gotta Catch Up!",
       "url": "https://www.livenation.com/event/G5vYZ_ab1YJWs/matteo-lane-we-gotta-catch-up",
       "venue": "The Masonic"
@@ -8231,31 +7957,11 @@
       "url": "https://www.livenation.com/event/G5vYZ_fM1TgAK/jimmy-carr-killing-jokes",
       "venue": "The Masonic"
     },
-    "the-midway:2026-11-27:dang-a-soulful-electronic-dance-night": {
-      "date": "2026-11-27",
-      "first_seen": "2026-10-12",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "DANG! - A Soulful Electronic Dance Night",
-      "url": "https://www.tixr.com/groups/midwaysf/events/dang-a-soulful-electronic-dance-night-210239",
-      "venue": "The Midway"
-    },
-    "the-midway:2026-11-28:funk-tribu": {
-      "date": "2026-11-28",
-      "first_seen": "2026-08-03",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Funk Tribu",
-      "url": "https://www.tixr.com/groups/midwaysf/events/funk-tribu-200503",
-      "venue": "The Midway"
-    },
     "the-midway:2026-12-04:vila-sf": {
       "date": "2026-12-04",
       "first_seen": "2026-11-23",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "VILA SF",
       "url": "https://www.tixr.com/groups/midwaysf/events/vila-sf-216040",
@@ -8265,7 +7971,7 @@
       "date": "2026-12-05",
       "first_seen": "2026-08-31",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Midnight Tyrannosaurus",
       "url": "https://www.tixr.com/groups/midwaysf/events/midnight-tyrannosaurus-204534",
@@ -8275,7 +7981,7 @@
       "date": "2026-12-05",
       "first_seen": "2026-07-18",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "ZINGARA - The Aliens Are Making Sounds",
       "url": "https://www.tixr.com/groups/midwaysf/events/zingara-the-aliens-are-making-sounds-198168",
@@ -8356,7 +8062,7 @@
       "first_seen": "2026-11-23",
       "new_notified": true,
       "reminder_notified": false,
-      "sold_out": true,
+      "sold_out": false,
       "title": "Feral Start with JSTJR (Extended Set)",
       "url": "https://www.tixr.com/groups/midwaysf/events/feral-start-with-jstjr-extended-set--215689",
       "venue": "The Midway"
@@ -8379,6 +8085,16 @@
       "sold_out": false,
       "title": "Andrew Bayer: A Light That Guides Weary Travelers Home",
       "url": "https://www.tixr.com/groups/midwaysf/events/andrew-bayer-a-light-that-guides-weary-travelers-home-206477",
+      "venue": "The Midway"
+    },
+    "the-midway:2027-01-15:subculture-vs-kearnage": {
+      "date": "2027-01-15",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Subculture vs Kearnage",
+      "url": "https://www.tixr.com/groups/midwaysf/events/subculture-vs-kearnage-214806",
       "venue": "The Midway"
     },
     "the-midway:2027-01-16:matroda": {
@@ -8491,6 +8207,16 @@
       "url": "https://www.tixr.com/groups/midwaysf/events/2000-s-rave-203982",
       "venue": "The Midway"
     },
+    "the-midway:2027-02-20:winter-bliss": {
+      "date": "2027-02-20",
+      "first_seen": "2026-12-01",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Winter Bliss",
+      "url": "https://www.tixr.com/groups/midwaysf/events/winter-bliss-215984",
+      "venue": "The Midway"
+    },
     "the-midway:2027-02-26:daily-bread-vanishing-point-tour": {
       "date": "2027-02-26",
       "first_seen": "2026-11-23",
@@ -8561,16 +8287,6 @@
       "url": "https://www.tixr.com/groups/midwaysf/events/blow-the-whistle-2000-s-hip-hop-party--214240",
       "venue": "The Midway"
     },
-    "the-warfield:2026-11-23:song-dongye": {
-      "date": "2026-11-23",
-      "first_seen": "2026-10-05",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Song Dongye",
-      "url": "https://www.thewarfieldtheatre.com/events/detail/1613808",
-      "venue": "The Warfield"
-    },
     "the-warfield:2026-12-03:roa": {
       "date": "2026-12-03",
       "first_seen": "2026-10-05",
@@ -8585,7 +8301,7 @@
       "date": "2026-12-04",
       "first_seen": "2026-10-05",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Cookies Christmas 2026 ft. Berner, Paul Wall, & Baby Bash",
       "url": "https://www.thewarfieldtheatre.com/events/detail/1640656",
@@ -8595,7 +8311,7 @@
       "date": "2026-12-11",
       "first_seen": "2026-10-12",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Trippie Redd",
       "url": "https://www.thewarfieldtheatre.com/events/detail/1619471",
