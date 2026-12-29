@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T17:18:55.882304-08:00",
+  "last_updated": "2026-12-28T18:18:26.311181-08:00",
   "schema_version": 1,
   "shows": {
     "august-hall:2027-01-13:aj-mclean-presents-alexander-james-the-better-man-tour": {
@@ -555,7 +555,7 @@
       "date": "2027-01-01",
       "first_seen": "2026-10-26",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": true,
       "title": "ILLENIUM",
       "url": "https://apeconcerts.com/events/illenium-270101/",
@@ -756,7 +756,7 @@
       "first_seen": "2026-10-26",
       "new_notified": true,
       "reminder_notified": true,
-      "sold_out": false,
+      "sold_out": true,
       "title": "New Year\u2019s Eve with Tainted Love",
       "url": "https://bimbos365club.com/tm-event/new-years-eve-with-tainted-love-2/",
       "venue": "Bimbo's 365 Club"
@@ -921,96 +921,6 @@
       "url": "https://bimbos365club.com/tm-event/marc-scibilia-buffalo-summer-world-tour-2027/",
       "venue": "Bimbo's 365 Club"
     },
-    "bottom-of-the-hill:2026-12-21:voodoo-dolly-cult-strange": {
-      "date": "2026-12-21",
-      "first_seen": "2026-11-09",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Voodoo Dolly : Cult Strange",
-      "url": "http://www.bottomofthehill.com/20261221.html",
-      "venue": "Bottom of the Hill"
-    },
-    "bottom-of-the-hill:2026-12-21:voodoo-dolly-the-reptile-house-debased": {
-      "date": "2026-12-21",
-      "first_seen": "2026-10-05",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Voodoo Dolly ~ The Reptile House ~ Debased",
-      "url": "http://www.bottomofthehill.com/20261221.html",
-      "venue": "Bottom of the Hill"
-    },
-    "bottom-of-the-hill:2026-12-22:the-hooks-the-greasy-gills-the-ultra-sounds": {
-      "date": "2026-12-22",
-      "first_seen": "2026-11-09",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "The Hooks ~ The Greasy Gills ~ The Ultra Sounds",
-      "url": "http://www.bottomofthehill.com/20261222.html",
-      "venue": "Bottom of the Hill"
-    },
-    "bottom-of-the-hill:2026-12-23:swingin-utters": {
-      "date": "2026-12-23",
-      "first_seen": "2026-11-09",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Swingin' Utters",
-      "url": "http://www.bottomofthehill.com/20261223.html",
-      "venue": "Bottom of the Hill"
-    },
-    "bottom-of-the-hill:2026-12-23:swingin-utters-western-addiction-seized-up": {
-      "date": "2026-12-23",
-      "first_seen": "2026-09-21",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Swingin' Utters ~ Western Addiction ~ Seized Up",
-      "url": "http://www.bottomofthehill.com/20261223.html",
-      "venue": "Bottom of the Hill"
-    },
-    "bottom-of-the-hill:2026-12-26:local-band-showcase": {
-      "date": "2026-12-26",
-      "first_seen": "2026-10-26",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Local band showcase",
-      "url": "http://www.bottomofthehill.com/20261226.html",
-      "venue": "Bottom of the Hill"
-    },
-    "bottom-of-the-hill:2026-12-26:local-band-showcase-featuring-top-secret-robot-alliance-electric-machine-gun-tits-varona-luke-sweeney-henry-thayer": {
-      "date": "2026-12-26",
-      "first_seen": "2026-10-26",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Local band showcase, featuring: Top Secret Robot Alliance ~ Electric Machine Gun Tits ~ Varona ~ Luke Sweeney ~ Henry Thayer",
-      "url": "http://www.bottomofthehill.com/20261226.html",
-      "venue": "Bottom of the Hill"
-    },
-    "bottom-of-the-hill:2026-12-27:local-band-showcase": {
-      "date": "2026-12-27",
-      "first_seen": "2026-10-26",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Local band showcase",
-      "url": "http://www.bottomofthehill.com/20261227.html",
-      "venue": "Bottom of the Hill"
-    },
-    "bottom-of-the-hill:2026-12-27:local-band-showcase-featuring-crop-top-funeral-cake-mark-eitzel-strange-cities-devoted-fans": {
-      "date": "2026-12-27",
-      "first_seen": "2026-10-26",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Local band showcase, featuring: Crop Top ~ Funeral Cake ~ Mark Eitzel ~ Strange Cities ~ Devoted Fans",
-      "url": "http://www.bottomofthehill.com/20261227.html",
-      "venue": "Bottom of the Hill"
-    },
     "bottom-of-the-hill:2026-12-28:man-or-astro-man-the-subsonics-dj-sid-presley": {
       "date": "2026-12-28",
       "first_seen": "2026-10-26",
@@ -1051,36 +961,6 @@
       "url": "http://www.bottomofthehill.com/20261231.html",
       "venue": "Bottom of the Hill"
     },
-    "chase-center:2026-12-22:golden-state-warriors-vs-dallas-mavericks": {
-      "date": "2026-12-22",
-      "first_seen": "2026-08-17",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Golden State Warriors vs. Dallas Mavericks",
-      "url": "https://www.ticketmaster.com/golden-state-warriors-vs-dallas-mavericks-san-francisco-california-12-22-2026/event/1C00650AB3A6D83E",
-      "venue": "Chase Center"
-    },
-    "chase-center:2026-12-25:golden-state-warriors-vs-denver-nuggets": {
-      "date": "2026-12-25",
-      "first_seen": "2026-08-17",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Golden State Warriors vs. Denver Nuggets",
-      "url": "https://www.ticketmaster.com/golden-state-warriors-vs-denver-nuggets-san-francisco-california-12-25-2026/event/1C00650AB3ACD846",
-      "venue": "Chase Center"
-    },
-    "chase-center:2026-12-27:golden-state-warriors-vs-minnesota-timberwolves": {
-      "date": "2026-12-27",
-      "first_seen": "2026-08-17",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Golden State Warriors vs. Minnesota Timberwolves",
-      "url": "https://www.ticketmaster.com/golden-state-warriors-vs-minnesota-timberwolves-san-francisco-california-12-27-2026/event/1C00650AB3B2D84C",
-      "venue": "Chase Center"
-    },
     "chase-center:2026-12-30:golden-state-warriors-vs-houston-rockets": {
       "date": "2026-12-30",
       "first_seen": "2026-08-17",
@@ -1095,7 +975,7 @@
       "date": "2027-01-02",
       "first_seen": "2026-08-17",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Golden State Warriors vs. Brooklyn Nets",
       "url": "https://www.ticketmaster.com/golden-state-warriors-vs-brooklyn-nets-san-francisco-california-01-02-2027/event/1C00650AB2E8D64D",
@@ -1105,7 +985,7 @@
       "date": "2027-01-06",
       "first_seen": "2026-08-17",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Golden State Warriors vs. New York Knicks",
       "url": "https://www.ticketmaster.com/golden-state-warriors-vs-new-york-san-francisco-california-01-06-2027/event/1C00650AB2EED656",
@@ -1115,7 +995,7 @@
       "date": "2027-01-07",
       "first_seen": "2026-08-17",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Golden State Warriors vs. Detroit Pistons",
       "url": "https://www.ticketmaster.com/golden-state-warriors-vs-detroit-pistons-san-francisco-california-01-07-2027/event/1C00650AB2F3D65C",
@@ -1814,7 +1694,7 @@
       "date": "2027-01-03",
       "first_seen": "2026-08-10",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": true,
       "title": "Lord Huron",
       "url": "https://apeconcerts.com/events/lord-huron-270103/",
@@ -2070,56 +1950,6 @@
       "url": "https://apeconcerts.com/events/ed-maverick-271015/",
       "venue": "Fox Theater"
     },
-    "great-american-music-hall:2026-12-21:gamh-staff-holiday-bazaar": {
-      "date": "2026-12-21",
-      "first_seen": "2026-12-21",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "GAMH Staff Holiday Bazaar",
-      "url": "https://wl.seetickets.us/event/gamh-staff-holiday-bazaar/715108?afflky=GreatAmericanMusicHall",
-      "venue": "Great American Music Hall"
-    },
-    "great-american-music-hall:2026-12-24:oakland-interfaith-gospel-choir-early-show": {
-      "date": "2026-12-24",
-      "first_seen": "2026-12-07",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Oakland Interfaith Gospel Choir [EARLY SHOW]",
-      "url": "https://wl.seetickets.us/event/oakland-interfaith-gospel-choir-early-show/705284?afflky=GreatAmericanMusicHall",
-      "venue": "Great American Music Hall"
-    },
-    "great-american-music-hall:2026-12-24:oakland-interfaith-gospel-choir-late-show": {
-      "date": "2026-12-24",
-      "first_seen": "2026-12-07",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Oakland Interfaith Gospel Choir [LATE SHOW]",
-      "url": "https://wl.seetickets.us/event/oakland-interfaith-gospel-choir-late-show/705283?afflky=GreatAmericanMusicHall",
-      "venue": "Great American Music Hall"
-    },
-    "great-american-music-hall:2026-12-26:jerry-s-middle-finger": {
-      "date": "2026-12-26",
-      "first_seen": "2026-12-15",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Jerry's Middle Finger",
-      "url": "https://wl.seetickets.us/event/jerrys-middle-finger/701372?afflky=GreatAmericanMusicHall",
-      "venue": "Great American Music Hall"
-    },
-    "great-american-music-hall:2026-12-27:jerry-s-middle-finger": {
-      "date": "2026-12-27",
-      "first_seen": "2026-12-15",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Jerry's Middle Finger",
-      "url": "https://wl.seetickets.us/event/Jerrys-Middle-Finger/701374?afflky=GreatAmericanMusicHall",
-      "venue": "Great American Music Hall"
-    },
     "great-american-music-hall:2026-12-30:joey-qui-ones": {
       "date": "2026-12-30",
       "first_seen": "2026-12-15",
@@ -2144,7 +1974,7 @@
       "date": "2027-01-02",
       "first_seen": "2026-12-21",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Greyhound, POS",
       "url": "https://wl.seetickets.us/event/greyhound-pos/713054?afflky=GreatAmericanMusicHall",
@@ -2180,6 +2010,16 @@
       "url": "https://wl.seetickets.us/event/lsd-and-the-search-for-god/704583?afflky=GreatAmericanMusicHall",
       "venue": "Great American Music Hall"
     },
+    "great-american-music-hall:2027-01-15:2-day-pass-the-16th-annual-bowie-bash": {
+      "date": "2027-01-15",
+      "first_seen": "2026-12-28",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "*2-DAY PASS* The 16th Annual Bowie Bash!",
+      "url": "https://wl.seetickets.us/event/2-day-pass-the-16th-annual-bowie-bash/707830?afflky=GreatAmericanMusicHall",
+      "venue": "Great American Music Hall"
+    },
     "great-american-music-hall:2027-01-15:the-16th-annual-bowie-bash": {
       "date": "2027-01-15",
       "first_seen": "2026-12-21",
@@ -2188,6 +2028,46 @@
       "sold_out": false,
       "title": "The 16th Annual Bowie Bash!",
       "url": "https://wl.seetickets.us/event/the-16th-annual-bowie-bash/707829?afflky=GreatAmericanMusicHall",
+      "venue": "Great American Music Hall"
+    },
+    "great-american-music-hall:2027-01-16:the-16th-annual-bowie-bash": {
+      "date": "2027-01-16",
+      "first_seen": "2026-12-28",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "The 16th Annual Bowie Bash!",
+      "url": "https://wl.seetickets.us/event/the-16th-annual-bowie-bash/707831?afflky=GreatAmericanMusicHall",
+      "venue": "Great American Music Hall"
+    },
+    "great-american-music-hall:2027-01-17:thomas-lennon-friends-sing-the-smiths": {
+      "date": "2027-01-17",
+      "first_seen": "2026-12-28",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Thomas Lennon & Friends Sing The Smiths",
+      "url": "https://wl.seetickets.us/event/thomas-lennon-and-friends-sing-the-smiths/710737?afflky=GreatAmericanMusicHall",
+      "venue": "Great American Music Hall"
+    },
+    "great-american-music-hall:2027-01-19:true-widow": {
+      "date": "2027-01-19",
+      "first_seen": "2026-12-28",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "True Widow",
+      "url": "https://wl.seetickets.us/event/true-widow/707017?afflky=GreatAmericanMusicHall",
+      "venue": "Great American Music Hall"
+    },
+    "great-american-music-hall:2027-01-21:jenny-yang-good-egg": {
+      "date": "2027-01-21",
+      "first_seen": "2026-12-28",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Jenny Yang: GOOD EGG",
+      "url": "https://wl.seetickets.us/event/jenny-yang-good-egg/712018?afflky=GreatAmericanMusicHall",
       "venue": "Great American Music Hall"
     },
     "greek-theatre:2027-04-15:tove-lo": {
@@ -2260,26 +2140,6 @@
       "url": "https://apeconcerts.com/events/sienna-spiro-270907/",
       "venue": "Greek Theatre"
     },
-    "neck-of-the-woods:2026-12-21:salsa-crazy-mondays": {
-      "date": "2026-12-21",
-      "first_seen": "2026-12-07",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Salsa Crazy Mondays",
-      "url": "https://www.neckofthewoodssf.com/tm-event/salsa-crazy-mondays-20/",
-      "venue": "Neck of the Woods"
-    },
-    "neck-of-the-woods:2026-12-22:karaoke-tuesday": {
-      "date": "2026-12-22",
-      "first_seen": "2026-12-07",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Karaoke Tuesday",
-      "url": "https://www.neckofthewoodssf.com/tm-event/karaoke-tuesday-25/",
-      "venue": "Neck of the Woods"
-    },
     "neck-of-the-woods:2026-12-28:salsa-crazy-mondays": {
       "date": "2026-12-28",
       "first_seen": "2026-12-15",
@@ -2314,7 +2174,7 @@
       "date": "2027-01-04",
       "first_seen": "2026-12-15",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Salsa Crazy Mondays",
       "url": "https://www.neckofthewoodssf.com/tm-event/salsa-crazy-mondays-22/",
@@ -2324,7 +2184,7 @@
       "date": "2027-01-05",
       "first_seen": "2026-12-15",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Karaoke Tuesday",
       "url": "https://www.neckofthewoodssf.com/tm-event/karaoke-tuesday-27/",
@@ -2410,6 +2270,16 @@
       "url": "https://www.neckofthewoodssf.com/tm-event/karaoke-tuesday-30/",
       "venue": "Neck of the Woods"
     },
+    "neck-of-the-woods:2027-01-29:sleepyhead-presents-recession-indicator": {
+      "date": "2027-01-29",
+      "first_seen": "2026-12-28",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "SLEEPYHEAD PRESENTS RECESSION INDICATOR",
+      "url": "https://www.neckofthewoodssf.com/tm-event/sleepyhead-presents-recession-indicator/",
+      "venue": "Neck of the Woods"
+    },
     "neck-of-the-woods:2027-02-01:salsa-crazy-mondays": {
       "date": "2027-02-01",
       "first_seen": "2026-12-21",
@@ -2438,6 +2308,16 @@
       "sold_out": false,
       "title": "TRIPLE SHOT OF ROCK",
       "url": "https://www.neckofthewoodssf.com/tm-event/triple-shot-of-rock/",
+      "venue": "Neck of the Woods"
+    },
+    "neck-of-the-woods:2027-02-08:salsa-crazy-mondays": {
+      "date": "2027-02-08",
+      "first_seen": "2026-12-28",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Salsa Crazy Mondays",
+      "url": "https://www.neckofthewoodssf.com/tm-event/salsa-crazy-mondays-27/",
       "venue": "Neck of the Woods"
     },
     "regency-ballroom:2027-01-15:mph-dj-18-and-over": {
@@ -2653,7 +2533,7 @@
       "date": "2027-01-07",
       "first_seen": "2026-10-05",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "CHRIS SIMPSON plays the songs of MINERAL",
       "url": "https://wl.seetickets.us/event/chris-simpson-plays-the-songs-of-mineral/706442?afflky=RickshawStop",
@@ -2738,24 +2618,6 @@
       "title": "PALOMA MORPHY",
       "url": "https://urldefense.com/v3/__https://wl.eventim.us/event/paloma-morphy/689810?afflky=POPSCENEPresents__;!!AEl5w8WD!pDQPuTyGaZB85bnLDZ_3dvt46vSPVodQTvxf0kqgBrWAYCxVlef2T6-kBW9vRcXZB5DR1R2tiKcBLIzU0KYFvMs1kbZ3BAE$",
       "venue": "Rickshaw Stop"
-    },
-    "sf-symphony-davies-symphony-hall:2026-12-22:holidays-with-the-tommy-dorsey-orchestra": {
-      "date": "2026-12-22",
-      "first_seen": "2026-07-18",
-      "new_notified": true,
-      "reminder_notified": true,
-      "title": "Holidays with the Tommy Dorsey Orchestra",
-      "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Tommy-Dorsey-Orchestra",
-      "venue": "SF Symphony (Davies Symphony Hall)"
-    },
-    "sf-symphony-davies-symphony-hall:2026-12-23:holly-jolly-pops-with-the-sf-symphony": {
-      "date": "2026-12-23",
-      "first_seen": "2026-07-18",
-      "new_notified": true,
-      "reminder_notified": true,
-      "title": "Holly Jolly Pops with the SF Symphony",
-      "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Holly-Jolly-Pops",
-      "venue": "SF Symphony (Davies Symphony Hall)"
     },
     "sf-symphony-davies-symphony-hall:2027-01-08:avatar-live-in-concert": {
       "date": "2027-01-08",
@@ -3696,26 +3558,6 @@
       "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Bronfman-Plays-Rachmaninoff",
       "venue": "SF Symphony (Davies Symphony Hall)"
     },
-    "sfjazz:2026-12-22:maurice-mobetta-brown-holiday-spectacular": {
-      "date": "2026-12-22",
-      "first_seen": "2026-08-03",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Maurice MOBETTA Brown Holiday Spectacular",
-      "url": "https://www.sfjazz.org/tickets/productions/26-27/maurice-mobetta-brown-holiday-spectacular/",
-      "venue": "SFJAZZ"
-    },
-    "sfjazz:2026-12-23:marcus-shelby-new-orchestra": {
-      "date": "2026-12-23",
-      "first_seen": "2026-08-03",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Marcus Shelby New Orchestra",
-      "url": "https://www.sfjazz.org/tickets/productions/26-27/marcus-shelby-new-orchestra-nutcracker-suite/",
-      "venue": "SFJAZZ"
-    },
     "sfjazz:2026-12-31:cimafunk": {
       "date": "2026-12-31",
       "first_seen": "2026-08-03",
@@ -3730,7 +3572,7 @@
       "date": "2027-01-07",
       "first_seen": "2026-08-10",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Chris Botti",
       "url": "https://www.sfjazz.org/tickets/productions/26-27/chris-botti/",
@@ -3740,7 +3582,7 @@
       "date": "2027-01-07",
       "first_seen": "2026-10-26",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Jenny Scheinman Quintet",
       "url": "https://www.sfjazz.org/tickets/productions/26-27/jenny-scheinman-quintet/",
@@ -4446,6 +4288,16 @@
       "url": "https://www.sfjazz.org/tickets/productions/26-27/chris-potter-septet/",
       "venue": "SFJAZZ"
     },
+    "sfjazz:2027-04-03:listening-party-martin-luther-mccoy": {
+      "date": "2027-04-03",
+      "first_seen": "2026-12-28",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Listening Party: Martin Luther McCoy",
+      "url": "https://www.sfjazz.org/tickets/productions/26-27/listening-party-martin-luther-mccoy/",
+      "venue": "SFJAZZ"
+    },
     "sfjazz:2027-04-03:martin-luther-mccoy": {
       "date": "2027-04-03",
       "first_seen": "2026-08-10",
@@ -4454,6 +4306,16 @@
       "sold_out": false,
       "title": "Martin Luther McCoy",
       "url": "https://www.sfjazz.org/tickets/productions/26-27/martin-luther-mccoy-ray-charles-tribute/",
+      "venue": "SFJAZZ"
+    },
+    "sfjazz:2027-04-04:matt-brewer-feat-gonzalo-rubalcaba": {
+      "date": "2027-04-04",
+      "first_seen": "2026-12-28",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Matt Brewer feat. Gonzalo Rubalcaba",
+      "url": "https://www.sfjazz.org/tickets/productions/26-27/matt-brewer-quintet/",
       "venue": "SFJAZZ"
     },
     "sfjazz:2027-04-04:matt-brewer-quintet": {
@@ -4536,9 +4398,39 @@
       "url": "https://www.sfjazz.org/tickets/productions/26-27/joe-lovano-coltrane-100/",
       "venue": "SFJAZZ"
     },
+    "sfjazz:2027-04-22:joe-lovano-paramount-quartet": {
+      "date": "2027-04-22",
+      "first_seen": "2026-12-28",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Joe Lovano: Paramount Quartet",
+      "url": "https://www.sfjazz.org/tickets/productions/26-27/joe-lovano-paramount-quartet/",
+      "venue": "SFJAZZ"
+    },
     "sfjazz:2027-04-23:joe-lovano-coltrane-100": {
       "date": "2027-04-23",
       "first_seen": "2026-08-10",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Joe Lovano: Coltrane 100",
+      "url": "https://www.sfjazz.org/tickets/productions/26-27/joe-lovano-coltrane-100/",
+      "venue": "SFJAZZ"
+    },
+    "sfjazz:2027-04-23:joe-lovano-paramount-quartet": {
+      "date": "2027-04-23",
+      "first_seen": "2026-12-28",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Joe Lovano: Paramount Quartet",
+      "url": "https://www.sfjazz.org/tickets/productions/26-27/joe-lovano-paramount-quartet/",
+      "venue": "SFJAZZ"
+    },
+    "sfjazz:2027-04-24:joe-lovano-coltrane-100": {
+      "date": "2027-04-24",
+      "first_seen": "2026-12-28",
       "new_notified": true,
       "reminder_notified": false,
       "sold_out": false,
@@ -4554,6 +4446,16 @@
       "sold_out": false,
       "title": "Joe Lovano: Paramount Quartet",
       "url": "https://www.sfjazz.org/tickets/productions/26-27/joe-lovano-paramount-quartet/",
+      "venue": "SFJAZZ"
+    },
+    "sfjazz:2027-04-25:joe-lovano-coltrane-100": {
+      "date": "2027-04-25",
+      "first_seen": "2026-12-28",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Joe Lovano: Coltrane 100",
+      "url": "https://www.sfjazz.org/tickets/productions/26-27/joe-lovano-coltrane-100/",
       "venue": "SFJAZZ"
     },
     "sfjazz:2027-04-25:joe-lovano-paramount-quartet": {
@@ -4574,6 +4476,16 @@
       "sold_out": false,
       "title": "Alfredo Rodr\u00edguez Band",
       "url": "https://www.sfjazz.org/tickets/productions/26-27/alfredo-rodriguez-band-feat-pedrito-martinez/",
+      "venue": "SFJAZZ"
+    },
+    "sfjazz:2027-04-29:open-soundcheck-alfredo-rodr-guez-band": {
+      "date": "2027-04-29",
+      "first_seen": "2026-12-28",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Open Soundcheck: Alfredo Rodr\u00edguez Band",
+      "url": "https://www.sfjazz.org/tickets/productions/26-27/open-soundcheck-alfredo-rodriguez-band/",
       "venue": "SFJAZZ"
     },
     "sfjazz:2027-05-01:j3po-joel-ross": {
@@ -4716,36 +4628,6 @@
       "url": "https://www.sfjazz.org/tickets/productions/26-27/chucho-valdes/",
       "venue": "SFJAZZ"
     },
-    "the-castro:2026-12-21:bitter-christmas": {
-      "date": "2026-12-21",
-      "first_seen": "2026-11-16",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Bitter Christmas",
-      "url": "https://apeconcerts.com/events/bitter-christmas-261221/",
-      "venue": "The Castro"
-    },
-    "the-castro:2026-12-22:female-trouble": {
-      "date": "2026-12-22",
-      "first_seen": "2026-11-16",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Female Trouble",
-      "url": "https://apeconcerts.com/events/female-trouble-261222/",
-      "venue": "The Castro"
-    },
-    "the-castro:2026-12-24:san-francisco-gay-men-s-chorus": {
-      "date": "2026-12-24",
-      "first_seen": "2026-08-31",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": true,
-      "title": "San Francisco Gay Men\u2019s Chorus",
-      "url": "https://apeconcerts.com/events/san-francisco-gay-mens-chorus-3/",
-      "venue": "The Castro"
-    },
     "the-castro:2026-12-31:horsegiirl": {
       "date": "2026-12-31",
       "first_seen": "2026-11-23",
@@ -4760,7 +4642,7 @@
       "date": "2027-01-07",
       "first_seen": "2026-10-12",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Sleepaway Camp: The Midnight Mass Experience",
       "url": "https://apeconcerts.com/events/sleepaway-camp-270107/",
@@ -5276,24 +5158,14 @@
       "url": "https://apeconcerts.com/events/marsh-270710/",
       "venue": "The Castro"
     },
-    "the-chapel:2026-12-23:the-fabulous-bud-e-luv-christmas-extravaganza": {
-      "date": "2026-12-23",
-      "first_seen": "2026-11-09",
+    "the-chapel:2026-12-30:canceled-scientist": {
+      "date": "2026-12-30",
+      "first_seen": "2026-12-28",
       "new_notified": true,
       "reminder_notified": true,
       "sold_out": false,
-      "title": "The Fabulous Bud E. Luv Christmas Extravaganza",
-      "url": "https://wl.seetickets.us/event/the-fabulous-bud-e-luv-christmas-extravaganza/710438?afflky=TheChapel",
-      "venue": "The Chapel"
-    },
-    "the-chapel:2026-12-26:chuck-prophet": {
-      "date": "2026-12-26",
-      "first_seen": "2026-10-05",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Chuck Prophet",
-      "url": "https://wl.seetickets.us/event/chuck-prophet/706760?afflky=TheChapel",
+      "title": "CANCELED: Scientist",
+      "url": "https://wl.seetickets.us/event/canceled-scientist/714434?afflky=TheChapel",
       "venue": "The Chapel"
     },
     "the-chapel:2026-12-30:scientist": {
@@ -5320,7 +5192,7 @@
       "date": "2027-01-02",
       "first_seen": "2026-11-23",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "The Dirty Dozen Brass Band",
       "url": "https://wl.seetickets.us/event/the-dirty-dozen-brass-band/712020?afflky=TheChapel",
@@ -5330,7 +5202,7 @@
       "date": "2027-01-07",
       "first_seen": "2026-10-12",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "The Loved Ones - Latest Hits Record Release!",
       "url": "https://wl.seetickets.us/event/the-loved-ones-latest-hits-record-release/707499?afflky=TheChapel",
@@ -6296,16 +6168,6 @@
       "url": "https://www.livenation.com/event/G5vYZ_pG510Al/midnight-generation-rooted-tour-2027",
       "venue": "The Fillmore"
     },
-    "the-independent:2026-12-23:ray-and-paul": {
-      "date": "2026-12-23",
-      "first_seen": "2026-10-19",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Ray and Paul",
-      "url": "https://apeconcerts.com/events/ray-and-paul-261223/",
-      "venue": "The Independent"
-    },
     "the-independent:2026-12-30:thievery-corporation": {
       "date": "2026-12-30",
       "first_seen": "2026-12-07",
@@ -6321,7 +6183,7 @@
       "first_seen": "2026-11-02",
       "new_notified": true,
       "reminder_notified": true,
-      "sold_out": false,
+      "sold_out": true,
       "title": "Thievery Corporation",
       "url": "https://apeconcerts.com/events/thievery-corporation-261231/",
       "venue": "The Independent"
@@ -6330,7 +6192,7 @@
       "date": "2027-01-02",
       "first_seen": "2026-11-02",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "SH\u0100HERI",
       "url": "https://apeconcerts.com/events/shaheri-270102/",
@@ -6340,7 +6202,7 @@
       "date": "2027-01-06",
       "first_seen": "2026-11-09",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Sab Star",
       "url": "https://apeconcerts.com/events/sab-star-270106/",
@@ -6350,7 +6212,7 @@
       "date": "2027-01-07",
       "first_seen": "2026-09-21",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Live On The Stoop",
       "url": "https://apeconcerts.com/events/stoop-sessions-live-270107/",
@@ -7226,34 +7088,6 @@
       "url": "https://apeconcerts.com/events/the-flatliners-270126/",
       "venue": "The Independent"
     },
-    "the-masonic:2026-12-22:ali-wong-live": {
-      "date": "2026-12-22",
-      "first_seen": "2026-07-18",
-      "new_notified": true,
-      "reminder_notified": true,
-      "title": "Ali Wong Live",
-      "url": "https://www.livenation.com/event/G5vYZ_A5ZHawT/ali-wong-live",
-      "venue": "The Masonic"
-    },
-    "the-masonic:2026-12-23:ali-wong-live": {
-      "date": "2026-12-23",
-      "first_seen": "2026-07-18",
-      "new_notified": true,
-      "reminder_notified": true,
-      "title": "Ali Wong Live",
-      "url": "https://www.livenation.com/event/G5vYZ_A5ZW_SC/ali-wong-live",
-      "venue": "The Masonic"
-    },
-    "the-masonic:2026-12-26:ali-wong-live": {
-      "date": "2026-12-26",
-      "first_seen": "2026-11-02",
-      "new_notified": true,
-      "reminder_notified": true,
-      "sold_out": false,
-      "title": "Ali Wong Live",
-      "url": "https://www.livenation.com/event/G5vYZ_A5ZT_Sl/ali-wong-live",
-      "venue": "The Masonic"
-    },
     "the-masonic:2027-01-08:jodeci-35th-anniversary-tour-of-forever-my-lady": {
       "date": "2027-01-08",
       "first_seen": "2026-10-26",
@@ -7526,7 +7360,7 @@
       "date": "2027-01-03",
       "first_seen": "2026-12-07",
       "new_notified": true,
-      "reminder_notified": false,
+      "reminder_notified": true,
       "sold_out": false,
       "title": "Nora En Pure",
       "url": "https://www.tixr.com/groups/midwaysf/events/nora-en-pure-217285",
@@ -7980,6 +7814,16 @@
       "sold_out": false,
       "title": "Haute & Freddy",
       "url": "https://www.thewarfieldtheatre.com/events/detail/1723556",
+      "venue": "The Warfield"
+    },
+    "the-warfield:2027-05-28:carpenter-brut": {
+      "date": "2027-05-28",
+      "first_seen": "2026-12-28",
+      "new_notified": true,
+      "reminder_notified": false,
+      "sold_out": false,
+      "title": "Carpenter Brut",
+      "url": "https://www.thewarfieldtheatre.com/events/detail/1723600",
       "venue": "The Warfield"
     },
     "the-warfield:2027-07-17:hum": {
